@@ -791,13 +791,14 @@ window.HAPPYDAYS_WIKI = (function () {
       updated: "2026-10-25",
       reading: 2,
       tags: [],
-      signatures: [{"author": "JINFANBO", "at": "2026-11-01T21:24:29+08:00", "action": "update", "title": "qwertyuiop", "topic": "神人堂"}],
+      signatures: [{"author": "JINFANBO", "at": "2026-11-01T21:24:29+08:00", "action": "update", "title": "qwertyuiop", "topic": "神人堂"}, {"author": "LZnofu", "at": "2026-11-15T11:52:28+08:00", "action": "update", "title": "qwertyuiop", "topic": "神人堂"}],
       content: `<h2>神人简介</h2>
 <p><strong>入服时间（魔童降世）</strong></p>
 <p><strong>2026年8月14日</strong></p>
 <p><strong>神人评价</strong></p>
 <p><em>亲日的“ 大哈子”</em>——zzx</p>
 <p>附JINFANBO讨贼檄文：</p>
+<p><a href="http://114.55.99.2:8000/wiki/#/doc/gallery-2">http://114.55.99.2:8000/wiki/#/doc/gallery-2</a></p>
 <h2>神人履历</h2>
 <p>进入服务器后加入了张家界，因张家界城主xiaom_u长时间不上线，qwer就顶替xiaom_u成为临时城主，在群内发无用信息，被骂后死性不改，仍旧招摇过市，aba在不知情情况下安慰qwer，导致aba被骂</p>
 <p>整日发布活动，在张家界，武汉，重庆，长沙，长白山建矿车站，然后建的太丑被嫌弃了（</p>

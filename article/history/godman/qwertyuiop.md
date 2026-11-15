@@ -26,6 +26,8 @@ tags:
 
 附JINFANBO讨贼檄文：
 
+[http://114.55.99.2:8000/wiki/#/doc/gallery-2](http://114.55.99.2:8000/wiki/#/doc/gallery-2)
+
 ## 神人履历
 
 进入服务器后加入了张家界，因张家界城主xiaom_u长时间不上线，qwer就顶替xiaom_u成为临时城主，在群内发无用信息，被骂后死性不改，仍旧招摇过市，aba在不知情情况下安慰qwer，导致aba被骂
