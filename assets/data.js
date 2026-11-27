@@ -69,7 +69,7 @@ window.HAPPYDAYS_WIKI = (function () {
       description: "服务器里各种神人",
       parentId: "history",
       order: 3,
-      docs: ["ok", "qwertyuiop", "alex", "666"]
+      docs: ["ok", "qwertyuiop", "alex", "666", "fish-text4"]
     },
     {
       id: "gallery",
@@ -951,11 +951,24 @@ window.HAPPYDAYS_WIKI = (function () {
 <p>国家成就：</p>
 <ol class="steps"><li>在不到两个月内国家突破20城镇，一度登顶排行榜</li><li>全服唯一一个举办过活动的体育馆&amp;&amp;游泳馆</li><li>全服经济发展较为良好，人口相对集中，发展较为迅速</li><li>东北唯一的博物馆</li></ol>
 <p><strong>不幸的是，联合行省在各方压力下于26年11月1日，由JINFANBO宣布解散，正式落下帷幕</strong></p>`
+    },
+    "fish-text4": {
+      title: "fish（孙笑川人格）",
+      emoji: "🐟",
+      category: "godman",
+      excerpt: "作恶多端这一块",
+      icon: "/icon.png",
+      updated: "2026-11-28",
+      reading: 5,
+      tags: [],
+      signatures: [{"author": "fish", "at": "2026-11-28T00:57:31+08:00", "action": "create", "title": "fish（孙笑川人格）", "topic": "神人堂"}],
+      content: `<h2>小节标题</h2>
+<p>在这里写正文。</p>`
     }
   };
 
   var allIds = [
-    "intro", "before-joining", "first-arrival", "shop-plugin", "build-town", "about-nations", "first-money", "resource-world-nether", "senluo-kitchen", "senluo-tavern", "money-making-guide", "lottery", "immersive-vehicles", "town-resources", "cheating-response", "behavior-chat", "world-map", "matopiraphai", "233-2233", "jinfanbo", "rhodes-island", "freedom-union", "dprk", "northeast-economic-alliance", "harbin-chronicle", "ok", "qwertyuiop", "gallery-1", "gallery-2", "fish-text3", "alex", "666", "fish-text2", "1", "zzx", "up"
+    "intro", "before-joining", "first-arrival", "shop-plugin", "build-town", "about-nations", "first-money", "resource-world-nether", "senluo-kitchen", "senluo-tavern", "money-making-guide", "lottery", "immersive-vehicles", "town-resources", "cheating-response", "behavior-chat", "world-map", "matopiraphai", "233-2233", "jinfanbo", "rhodes-island", "freedom-union", "dprk", "northeast-economic-alliance", "harbin-chronicle", "ok", "qwertyuiop", "gallery-1", "gallery-2", "fish-text3", "alex", "666", "fish-text2", "1", "zzx", "up", "fish-text4"
   ];
 
   return {

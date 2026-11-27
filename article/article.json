@@ -9,8 +9,8 @@
     "domain": "114.55.99.2:8000"
   },
   "topicCount": 9,
-  "articleCount": 36,
-  "lastUpdated": "2026-11-03",
+  "articleCount": 37,
+  "lastUpdated": "2026-11-28",
   "topics": [
     {
       "id": "intro",
@@ -89,7 +89,7 @@
       "directory": "history/godman",
       "parentId": "history",
       "order": 3,
-      "articleCount": 4
+      "articleCount": 5
     },
     {
       "id": "gallery",
@@ -581,6 +581,19 @@
       "tags": [],
       "file": "history/nations/up.md",
       "source": "/wiki/#/doc/up"
+    },
+    {
+      "slug": "fish-text4",
+      "order": 38,
+      "topic": "godman",
+      "title": "fish（孙笑川人格）",
+      "description": "作恶多端这一块",
+      "emoji": "🐟",
+      "updated": "2026-11-28",
+      "readingTime": 5,
+      "tags": [],
+      "file": "history/godman/fish-text4.md",
+      "source": "/wiki/#/doc/fish-text4"
     }
   ]
 }
