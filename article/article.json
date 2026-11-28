@@ -591,7 +591,9 @@
       "emoji": "🐟",
       "updated": "2026-11-28",
       "readingTime": 5,
-      "tags": [],
+      "tags": [
+        "历史"
+      ],
       "file": "history/godman/fish-text4.md",
       "source": "/wiki/#/doc/fish-text4"
     }
