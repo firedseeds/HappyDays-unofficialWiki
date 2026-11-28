@@ -255,14 +255,14 @@ window.HAPPYDAYS_WIKI = (function () {
       updated: "2026-10-25",
       reading: 1,
       tags: [],
-      signatures: [],
+      signatures: [{"author": "LZnofu", "at": "2026-11-28T14:43:18+08:00", "action": "update", "title": "建立城邦", "topic": "新手教程"}],
       content: `<p>首先坐火车到你想<strong>创建/加入</strong>城镇的地方：</p>
 <p><code>/t join [城镇名]</code>加入城镇（如果加入的城镇<strong>未设置为开放</strong>状态，则<strong>无法加入</strong>）</p>
 <p><code>/t leave</code>退出城镇（有二次确认）</p>
 <p><code>/t new [城镇名]</code>在当前位置创建一个新的城镇（无消耗）</p>
-<p><strong>注意</strong>：必须与现有领地相连，且不能跨世界</p>
 <p><code>/t deposit [金额]</code> 向城镇银行<strong>存钱</strong>，<strong>可用于扩地，建立哨站</strong>等</p>
 <p><code>/t claim</code> 可声明脚下土地区块（<strong>需要200块钱</strong>）</p>
+<p><strong>注意</strong>：必须与现有领地相连，且不能跨世界</p>
 <p><code>/t withdraw [金额]</code>从城镇银行<strong>取钱</strong></p>
 <p><code>/t delete</code> 可删除已生成的城镇</p>`
     },

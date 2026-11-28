@@ -811,6 +811,15 @@
         "title": "fish（孙笑川人格）",
         "topic": "神人堂"
       }
+    ],
+    "build-town": [
+      {
+        "author": "LZnofu",
+        "at": "2026-11-28T14:43:18+08:00",
+        "action": "update",
+        "title": "建立城邦",
+        "topic": "新手教程"
+      }
     ]
   }
 }
