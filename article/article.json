@@ -9,8 +9,8 @@
     "domain": "114.55.99.2:8000"
   },
   "topicCount": 9,
-  "articleCount": 37,
-  "lastUpdated": "2026-11-28",
+  "articleCount": 38,
+  "lastUpdated": "2026-11-29",
   "topics": [
     {
       "id": "intro",
@@ -80,7 +80,7 @@
       "parentId": "history",
       "order": 2,
       "emoji": "🏙️",
-      "articleCount": 6
+      "articleCount": 7
     },
     {
       "id": "godman",
@@ -596,6 +596,19 @@
       ],
       "file": "history/godman/fish-text4.md",
       "source": "/wiki/#/doc/fish-text4"
+    },
+    {
+      "slug": "xyz",
+      "order": 39,
+      "topic": "nations",
+      "title": "桂林小鱼仔有限责任公司 XYZ",
+      "description": "桂林小鱼仔有限公司 Guilin Xiaoyuzai Co., Ltd.",
+      "emoji": "📄",
+      "updated": "2026-11-29",
+      "readingTime": 78,
+      "tags": [],
+      "file": "history/nations/xyz.md",
+      "source": "/wiki/#/doc/xyz"
     }
   ]
 }

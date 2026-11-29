@@ -61,7 +61,7 @@ window.HAPPYDAYS_WIKI = (function () {
       description: "服务器中的国家、城镇与编年记录。",
       parentId: "history",
       order: 2,
-      docs: ["rhodes-island", "freedom-union", "dprk", "northeast-economic-alliance", "harbin-chronicle", "up"]
+      docs: ["rhodes-island", "freedom-union", "dprk", "northeast-economic-alliance", "harbin-chronicle", "up", "xyz"]
     },
     {
       id: "godman",
@@ -974,11 +974,23 @@ window.HAPPYDAYS_WIKI = (function () {
 <p>fish是怎么维护机器的呢，当然是用tw关掉了客户端的生物渲染和生物运算，所以丝毫不卡😋</p>
 <ul><li>村民，发酵蜘蛛眼，虚弱药水</li></ul>
 <p>敬请期待</p>`
+    },
+    "xyz": {
+      title: "桂林小鱼仔有限责任公司 XYZ",
+      emoji: "📄",
+      category: "nations",
+      excerpt: "桂林小鱼仔有限公司 Guilin Xiaoyuzai Co., Ltd.",
+      icon: "/icon.png",
+      updated: "2026-11-29",
+      reading: 78,
+      tags: [],
+      signatures: [{"author": "xiaoyuzai118", "at": "2026-11-29T09:33:19+08:00", "action": "create", "title": "桂林小鱼仔有限责任公司 XYZ", "topic": "国家/城镇"}],
+      content: `<p>桂林小鱼仔有限责任公司（XYZ），因不明原因，（可能被BUG）踢出联合行省，之后计划建立属于自己的独立国家，最初将其命名为广西壮族自治区。 之后发现该名称太像广西撞死四只鸡，于是更名为小鱼仔有限责任公司。 为了方便标识，在名称后面增加英文简称 XYZ。有了今天的小鱼仔有限责任公司，该公司从事卖便宜货物，广西城际铁路的维护工作等。</p>`
     }
   };
 
   var allIds = [
-    "intro", "before-joining", "first-arrival", "shop-plugin", "build-town", "about-nations", "first-money", "resource-world-nether", "senluo-kitchen", "senluo-tavern", "money-making-guide", "lottery", "immersive-vehicles", "town-resources", "cheating-response", "behavior-chat", "world-map", "matopiraphai", "233-2233", "jinfanbo", "rhodes-island", "freedom-union", "dprk", "northeast-economic-alliance", "harbin-chronicle", "ok", "qwertyuiop", "gallery-1", "gallery-2", "fish-text3", "alex", "666", "fish-text2", "1", "zzx", "up", "fish-text4"
+    "intro", "before-joining", "first-arrival", "shop-plugin", "build-town", "about-nations", "first-money", "resource-world-nether", "senluo-kitchen", "senluo-tavern", "money-making-guide", "lottery", "immersive-vehicles", "town-resources", "cheating-response", "behavior-chat", "world-map", "matopiraphai", "233-2233", "jinfanbo", "rhodes-island", "freedom-union", "dprk", "northeast-economic-alliance", "harbin-chronicle", "ok", "qwertyuiop", "gallery-1", "gallery-2", "fish-text3", "alex", "666", "fish-text2", "1", "zzx", "up", "fish-text4", "xyz"
   ];
 
   return {
