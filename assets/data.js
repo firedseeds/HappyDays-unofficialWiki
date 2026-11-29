@@ -78,6 +78,14 @@ window.HAPPYDAYS_WIKI = (function () {
       parentId: null,
       order: 6,
       docs: ["gallery-1", "gallery-2"]
+    },
+    {
+      id: "pf",
+      name: "公共设施",
+      description: "世界公共设施（厕所，食物机，AED等）",
+      parentId: null,
+      order: 7,
+      docs: ["pfmianbaoji"]
     }
   ];
 
@@ -986,11 +994,23 @@ window.HAPPYDAYS_WIKI = (function () {
       tags: [],
       signatures: [{"author": "xiaoyuzai118", "at": "2026-11-29T09:33:19+08:00", "action": "create", "title": "桂林小鱼仔有限责任公司 XYZ", "topic": "国家/城镇"}],
       content: `<p>桂林小鱼仔有限责任公司（XYZ），因不明原因，（可能被BUG）踢出联合行省，之后计划建立属于自己的独立国家，最初将其命名为广西壮族自治区。 之后发现该名称太像广西撞死四只鸡，于是更名为小鱼仔有限责任公司。 为了方便标识，在名称后面增加英文简称 XYZ。有了今天的小鱼仔有限责任公司，该公司从事卖便宜货物，广西城际铁路的维护工作等。</p>`
+    },
+    "pfmianbaoji": {
+      title: "北京面包机",
+      emoji: "📄",
+      category: "pf",
+      excerpt: "可供应食物",
+      icon: "/icon.png",
+      updated: "2026-11-29",
+      reading: 5,
+      tags: [],
+      signatures: [{"author": "xiaoyuzai118", "at": "2026-11-29T21:50:48+08:00", "action": "create", "title": "北京面包机", "topic": "公共设施"}],
+      content: `<p>公共面包机位于北京站出站口左侧，出生点右侧 这个面包机可无限生产面包，并免费 使用方法：按下出餐口旁按钮，面包机就会出一个面包，可多次取面包。</p>`
     }
   };
 
   var allIds = [
-    "intro", "before-joining", "first-arrival", "shop-plugin", "build-town", "about-nations", "first-money", "resource-world-nether", "senluo-kitchen", "senluo-tavern", "money-making-guide", "lottery", "immersive-vehicles", "town-resources", "cheating-response", "behavior-chat", "world-map", "matopiraphai", "233-2233", "jinfanbo", "rhodes-island", "freedom-union", "dprk", "northeast-economic-alliance", "harbin-chronicle", "ok", "qwertyuiop", "gallery-1", "gallery-2", "fish-text3", "alex", "666", "fish-text2", "1", "zzx", "up", "fish-text4", "xyz"
+    "intro", "before-joining", "first-arrival", "shop-plugin", "build-town", "about-nations", "first-money", "resource-world-nether", "senluo-kitchen", "senluo-tavern", "money-making-guide", "lottery", "immersive-vehicles", "town-resources", "cheating-response", "behavior-chat", "world-map", "matopiraphai", "233-2233", "jinfanbo", "rhodes-island", "freedom-union", "dprk", "northeast-economic-alliance", "harbin-chronicle", "ok", "qwertyuiop", "gallery-1", "gallery-2", "fish-text3", "alex", "666", "fish-text2", "1", "zzx", "up", "fish-text4", "xyz", "pfmianbaoji"
   ];
 
   return {

@@ -8,8 +8,8 @@
     "language": "zh-CN",
     "domain": "114.55.99.2:8000"
   },
-  "topicCount": 9,
-  "articleCount": 38,
+  "topicCount": 10,
+  "articleCount": 39,
   "lastUpdated": "2026-11-29",
   "topics": [
     {
@@ -100,6 +100,15 @@
       "emoji": "🖼️",
       "articleCount": 2,
       "parentId": null
+    },
+    {
+      "id": "pf",
+      "name": "公共设施",
+      "description": "世界公共设施（厕所，食物机，AED等）",
+      "directory": "pf",
+      "parentId": null,
+      "order": 7,
+      "articleCount": 1
     }
   ],
   "articles": [
@@ -609,6 +618,19 @@
       "tags": [],
       "file": "history/nations/xyz.md",
       "source": "/wiki/#/doc/xyz"
+    },
+    {
+      "slug": "pfmianbaoji",
+      "order": 40,
+      "topic": "pf",
+      "title": "北京面包机",
+      "description": "可供应食物",
+      "emoji": "📄",
+      "updated": "2026-11-29",
+      "readingTime": 5,
+      "tags": [],
+      "file": "pf/pfmianbaoji.md",
+      "source": "/wiki/#/doc/pfmianbaoji"
     }
   ]
 }
