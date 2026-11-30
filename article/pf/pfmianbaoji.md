@@ -4,7 +4,7 @@ description: "可供应食物"
 topic: "公共设施"
 topic_id: "pf"
 updated: "2026-11-29"
-reading_time: 5
+reading_time: 2
 emoji: "📄"
 order: 40
 slug: "pfmianbaoji"

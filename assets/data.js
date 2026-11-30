@@ -1001,9 +1001,9 @@ window.HAPPYDAYS_WIKI = (function () {
       excerpt: "可供应食物",
       icon: "/icon.png",
       updated: "2026-11-29",
-      reading: 5,
+      reading: 2,
       tags: [],
-      signatures: [{"author": "xiaoyuzai118", "at": "2026-11-29T21:50:48+08:00", "action": "create", "title": "北京面包机", "topic": "公共设施"}],
+      signatures: [{"author": "xiaoyuzai118", "at": "2026-11-29T21:50:48+08:00", "action": "create", "title": "北京面包机", "topic": "公共设施"}, {"author": "xiaoyuzai118", "at": "2026-11-30T19:58:58+08:00", "action": "update", "title": "北京面包机", "topic": "公共设施"}],
       content: `<p>公共面包机位于北京站出站口左侧，出生点右侧 这个面包机可无限生产面包，并免费 使用方法：按下出餐口旁按钮，面包机就会出一个面包，可多次取面包。</p>`
     }
   };
