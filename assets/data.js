@@ -431,7 +431,7 @@ window.HAPPYDAYS_WIKI = (function () {
       updated: "2026-10-25",
       reading: 2,
       tags: [],
-      signatures: [{"author": "LZnofu", "at": "2026-10-27T23:13:43+08:00", "action": "update", "title": "沉浸车辆", "topic": "进阶教程"}, {"author": "LZnofu", "at": "2026-10-27T23:15:40+08:00", "action": "update", "title": "沉浸车辆", "topic": "进阶教程"}, {"author": "LZnofu", "at": "2026-11-14T21:54:44+08:00", "action": "update", "title": "沉浸车辆", "topic": "进阶教程"}],
+      signatures: [{"author": "LZnofu", "at": "2026-10-27T23:13:43+08:00", "action": "update", "title": "沉浸车辆", "topic": "进阶教程"}, {"author": "LZnofu", "at": "2026-10-27T23:15:40+08:00", "action": "update", "title": "沉浸车辆", "topic": "进阶教程"}, {"author": "LZnofu", "at": "2026-11-14T21:54:44+08:00", "action": "update", "title": "沉浸车辆", "topic": "进阶教程"}, {"author": "xiaoyuzai118", "at": "2026-11-30T20:06:28+08:00", "action": "update", "title": "沉浸车辆", "topic": "进阶教程"}],
       content: `<p>当然，服务器是有载具的，不能合成</p>
 <h2>汽车</h2>
 <p>在本服，汽车是一种交通方式。</p>
@@ -448,7 +448,7 @@ window.HAPPYDAYS_WIKI = (function () {
 <h4>洗车</h4>
 <p>车在下雨天行驶时，车会沾上污垢 1.可以拿一个水桶，放在车架下中，等待几秒</p>
 <p>2.等待下雨天，停车等待</p>
-<p>3.在洗车站洗车，在SF、金林、威海、武汉、张家界装有</p>
+<p>3.在洗车站洗车，据不完全统计，在SF、金林、威海、武汉、张家界、桂林装有（调查时间11月30日）</p>
 <p><del><strong>4.把车开到河里，冲出来（不建议，危险）</strong></del></p>
 <h4>发动机异响</h4>
 <p>当发动机出现异响，代表发动机里程达到500km，需要寻找op更换（免费）</p>
@@ -458,7 +458,7 @@ window.HAPPYDAYS_WIKI = (function () {
 <p>在加油站里购买加油券（重庆特惠20），右击加油站，选择价格，等待出油（如果有油则跳过该步骤），再次右击加油站，开始加油</p>
 <p>当显示：<code>Vehicle is full,disconnecting.</code>表示车辆加满油了，如果没有出现提示 ，继续加油</p>
 <h2>飞机</h2>
-<p>（我没开过awa）</p>
+<p>（我没开过awa） 飞机也是要考驾照的，在大连机场考试，建议在单人练练（比汽车难） 过了之后在小屋门前买驾照（20000块）</p>
 <h2>P菜单设置翻译</h2>
 <h4>第一页 RENDERING（渲染设置）</h4>
 <div class="table-wrap"><table><thead><tr><th>选项</th><th>翻译</th><th>备注</th></tr></thead><tbody><tr><td>renderHUD_1P</td><td>第一人称显示 HUD</td><td>开 = 第一人称屏幕上显示HUD</td></tr><tr><td>renderHUD_3P</td><td>第三人称显示 HUD</td><td>开 = 第三人称屏幕上显示HUD</td></tr><tr><td>fullHUD_1P</td><td>第一人称完整 HUD</td><td>开着会占更多屏幕，但更全</td></tr><tr><td>fullHUD_3P</td><td>第三人称完整 HUD</td><td>同上，仅第三人称生效</td></tr><tr><td>transpHUD_1P</td><td>第一人称 HUD 透明化</td><td>开着 HUD 变半透明，不挡视线</td></tr><tr><td>renderWindows</td><td>渲染车窗玻璃</td><td>关掉能省性能</td></tr><tr><td>freecam_3P</td><td>第三人称自由视角</td><td>镜头独立，不跟车转</td></tr><tr><td>renderBeams</td><td>渲染车灯光束</td><td>夜景灯光效果</td></tr><tr><td>brightLights</td><td>高亮灯光</td><td>灯更亮更明显</td></tr><tr><td>blendedLights</td><td>混合柔光</td><td>灯光柔和</td></tr><tr><td>lightsTransp</td><td>灯光透明</td><td>灯罩半透明效果</td></tr></tbody></table></div>
