@@ -431,7 +431,7 @@ window.HAPPYDAYS_WIKI = (function () {
       updated: "2026-10-25",
       reading: 2,
       tags: [],
-      signatures: [{"author": "LZnofu", "at": "2026-10-27T23:13:43+08:00", "action": "update", "title": "沉浸车辆", "topic": "进阶教程"}, {"author": "LZnofu", "at": "2026-10-27T23:15:40+08:00", "action": "update", "title": "沉浸车辆", "topic": "进阶教程"}, {"author": "LZnofu", "at": "2026-11-14T21:54:44+08:00", "action": "update", "title": "沉浸车辆", "topic": "进阶教程"}, {"author": "xiaoyuzai118", "at": "2026-11-30T20:06:28+08:00", "action": "update", "title": "沉浸车辆", "topic": "进阶教程"}],
+      signatures: [{"author": "LZnofu", "at": "2026-10-27T23:13:43+08:00", "action": "update", "title": "沉浸车辆", "topic": "进阶教程"}, {"author": "LZnofu", "at": "2026-10-27T23:15:40+08:00", "action": "update", "title": "沉浸车辆", "topic": "进阶教程"}, {"author": "LZnofu", "at": "2026-11-14T21:54:44+08:00", "action": "update", "title": "沉浸车辆", "topic": "进阶教程"}, {"author": "xiaoyuzai118", "at": "2026-11-30T20:06:28+08:00", "action": "update", "title": "沉浸车辆", "topic": "进阶教程"}, {"author": "xiaoyuzai118", "at": "2026-11-30T20:07:11+08:00", "action": "update", "title": "沉浸车辆", "topic": "进阶教程"}],
       content: `<p>当然，服务器是有载具的，不能合成</p>
 <h2>汽车</h2>
 <p>在本服，汽车是一种交通方式。</p>
