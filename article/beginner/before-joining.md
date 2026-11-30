@@ -1,6 +1,6 @@
 ---
 title: "进入游戏前"
-description: "配置推荐使用强劲的电脑、笔记本或手..."
+description: "配置推荐使用强劲的电脑、笔记本或手机......"
 topic: "新手教程"
 topic_id: "beginner"
 updated: "2026-10-25"
