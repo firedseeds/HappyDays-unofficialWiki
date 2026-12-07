@@ -3,6 +3,9 @@
   "articles": {
     "xyz": {
       "earliest": "7d30aa33c1cacb375ee28600c87aae5019500812"
+    },
+    "up": {
+      "earliest": "d16bd86b2d296f7a3576896435ecbd289aaea6ac"
     }
   }
 }
