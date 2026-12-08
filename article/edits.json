@@ -931,6 +931,15 @@
         "title": "自由联邦共同体 Freedom Union",
         "topic": "国家/城镇"
       }
+    ],
+    "net-music": [
+      {
+        "author": "LZnofu",
+        "at": "2026-12-08T19:50:50+08:00",
+        "action": "create",
+        "title": "网络音乐机",
+        "topic": "进阶教程"
+      }
     ]
   }
 }

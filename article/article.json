@@ -9,8 +9,8 @@
     "domain": "114.55.99.2:8000"
   },
   "topicCount": 10,
-  "articleCount": 39,
-  "lastUpdated": "2026-11-29",
+  "articleCount": 40,
+  "lastUpdated": "2026-12-08",
   "topics": [
     {
       "id": "intro",
@@ -39,7 +39,7 @@
       "order": 3,
       "description": "资源、经济、载具与城镇发展。",
       "emoji": "🧭",
-      "articleCount": 8,
+      "articleCount": 9,
       "parentId": null
     },
     {
@@ -631,6 +631,19 @@
       "tags": [],
       "file": "pf/pfmianbaoji.md",
       "source": "/wiki/#/doc/pfmianbaoji"
+    },
+    {
+      "slug": "net-music",
+      "order": 41,
+      "topic": "advanced",
+      "title": "网络音乐机",
+      "description": "在服务器中，网络音乐机仅可播放刻录机刻录的内容。",
+      "emoji": "🎧",
+      "updated": "2026-12-08",
+      "readingTime": 2,
+      "tags": [],
+      "file": "advanced/net-music.md",
+      "source": "/wiki/#/doc/net-music"
     }
   ]
 }

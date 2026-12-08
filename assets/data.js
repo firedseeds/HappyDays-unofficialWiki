@@ -29,7 +29,7 @@ window.HAPPYDAYS_WIKI = (function () {
       description: "资源、经济、载具与城镇发展。",
       parentId: null,
       order: 3,
-      docs: ["resource-world-nether", "senluo-kitchen", "senluo-tavern", "money-making-guide", "lottery", "immersive-vehicles", "town-resources", "fish-text2"]
+      docs: ["resource-world-nether", "senluo-kitchen", "senluo-tavern", "money-making-guide", "lottery", "immersive-vehicles", "town-resources", "fish-text2", "net-music"]
     },
     {
       id: "rules",
@@ -1012,11 +1012,40 @@ window.HAPPYDAYS_WIKI = (function () {
       tags: [],
       signatures: [{"author": "xiaoyuzai118", "at": "2026-11-29T21:50:48+08:00", "action": "create", "title": "北京面包机", "topic": "公共设施"}, {"author": "xiaoyuzai118", "at": "2026-11-30T19:58:58+08:00", "action": "update", "title": "北京面包机", "topic": "公共设施"}],
       content: `<p>公共面包机位于北京站出站口左侧，出生点右侧 这个面包机可无限生产面包，并免费 使用方法：按下出餐口旁按钮，面包机就会出一个面包，可多次取面包。</p>`
+    },
+    "net-music": {
+      title: "网络音乐机",
+      emoji: "🎧",
+      category: "advanced",
+      excerpt: "在服务器中，网络音乐机仅可播放刻录机刻录的内容。",
+      icon: "/icon.png",
+      updated: "2026-12-08",
+      reading: 2,
+      tags: [],
+      signatures: [{"author": "LZnofu", "at": "2026-12-08T19:50:50+08:00", "action": "create", "title": "网络音乐机", "topic": "进阶教程"}],
+      content: `<p>在服务器中，网络音乐机仅可播放<a href="https://www.mcmod.cn/item/830899.html"><strong>刻录机</strong></a>刻录的内容。</p>
+<h2>（网易云）音乐ID</h2>
+<p>１.网页端：找到你想播放的歌曲，进入音乐界面，以《<em>Never Gonna Give You Up (2022 Remaster)</em>》链接举例</p>
+<p><a href="https://music.163.com/#/song?id=1948611621">https://music.163.com/#/song?id=<strong>1948611621</strong></a></p>
+<p>摘取id=后的数字（粗体），这就是网易云音乐ＩＤ</p>
+<p>２.客户端：找到你想播放的歌曲，右键选择并复制歌曲链接，这就是网易云音乐ＩＤ</p>
+<h2>刻录机</h2>
+<p>可以输入网易云音乐id，放入 <a href="https://www.mcmod.cn/item/830385.html">音乐唱片</a>来刻录唱片。</p>
+<p>勾选【只读】会无法第二次刻录唱片。 如果刻录错误，请检查歌曲ＩＤ。</p>
+<p><strong>（建议不要刻录ＶＩＰ歌曲）</strong></p>
+<h2>唱片＆唱片机</h2>
+<p>这是模组最核心的部分，两种物品均可在北京购买：</p>
+<p>唱片1000，唱片机3000</p>
+<p>刻录完后，将模组唱片机放置在喜欢的地方，再将唱片放置在唱片机上。</p>
+<p><strong>（注：一些歌曲无法正常播放，似乎是兼容问题？）</strong></p>
+<h2>一些歌曲</h2>
+<p>列举一些歌曲</p>
+<div class="table-wrap"><table><thead><tr><th><strong>歌曲</strong></th><th><strong>ＩＤ</strong></th></tr></thead><tbody><tr><td>雨爱（司凤版）</td><td>3445953575</td></tr><tr><td>你看到的我（DJ版）</td><td>1377530437</td></tr><tr><td>黑街</td><td>5256046</td></tr><tr><td>森林舞曲（熊大快跑）</td><td>3369383666</td></tr><tr><td>never see me again</td><td>2163464679</td></tr><tr><td>Die For You</td><td>1974630461</td></tr></tbody></table></div>`
     }
   };
 
   var allIds = [
-    "intro", "before-joining", "first-arrival", "shop-plugin", "build-town", "about-nations", "first-money", "resource-world-nether", "senluo-kitchen", "senluo-tavern", "money-making-guide", "lottery", "immersive-vehicles", "town-resources", "cheating-response", "behavior-chat", "world-map", "matopiraphai", "233-2233", "jinfanbo", "rhodes-island", "freedom-union", "dprk", "northeast-economic-alliance", "harbin-chronicle", "ok", "qwertyuiop", "gallery-1", "gallery-2", "fish-text3", "alex", "666", "fish-text2", "1", "zzx", "up", "fish-text4", "xyz", "pfmianbaoji"
+    "intro", "before-joining", "first-arrival", "shop-plugin", "build-town", "about-nations", "first-money", "resource-world-nether", "senluo-kitchen", "senluo-tavern", "money-making-guide", "lottery", "immersive-vehicles", "town-resources", "cheating-response", "behavior-chat", "world-map", "matopiraphai", "233-2233", "jinfanbo", "rhodes-island", "freedom-union", "dprk", "northeast-economic-alliance", "harbin-chronicle", "ok", "qwertyuiop", "gallery-1", "gallery-2", "fish-text3", "alex", "666", "fish-text2", "1", "zzx", "up", "fish-text4", "xyz", "pfmianbaoji", "net-music"
   ];
 
   return {
