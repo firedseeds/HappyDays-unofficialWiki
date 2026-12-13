@@ -61,7 +61,7 @@ window.HAPPYDAYS_WIKI = (function () {
       description: "服务器中的国家、城镇与编年记录。",
       parentId: "history",
       order: 2,
-      docs: ["rhodes-island", "freedom-union", "dprk", "northeast-economic-alliance", "harbin-chronicle", "up", "xyz"]
+      docs: ["rhodes-island", "freedom-union", "dprk", "northeast-economic-alliance", "harbin-chronicle", "up", "xyz", "euos"]
     },
     {
       id: "godman",
@@ -1043,11 +1043,24 @@ window.HAPPYDAYS_WIKI = (function () {
 <h2>一些歌曲</h2>
 <p>列举一些歌曲</p>
 <div class="table-wrap"><table><thead><tr><th><strong>歌曲</strong></th><th><strong>ＩＤ</strong></th></tr></thead><tbody><tr><td>雨爱（司凤版）</td><td>3445953575</td></tr><tr><td>你看到的我（DJ版）</td><td>1377530437</td></tr><tr><td>黑街</td><td>5256046</td></tr><tr><td>森林舞曲（熊大快跑）</td><td>3369383666</td></tr><tr><td>never see me again</td><td>2163464679</td></tr><tr><td>Die For You</td><td>1974630461</td></tr></tbody></table></div>`
+    },
+    "euos": {
+      title: "欧亚国家联盟‌Eurasian Union of States‌",
+      emoji: "📄",
+      category: "nations",
+      excerpt: "无",
+      icon: "/icon.png",
+      updated: "2026-12-13",
+      reading: 5,
+      tags: [],
+      signatures: [{"author": "JINFANBO", "at": "2026-12-13T13:53:21+08:00", "action": "create", "title": "欧亚国家联盟‌Eurasian Union of States‌", "topic": "国家/城镇"}],
+      content: `<h2>两个国家合并的一个国家——2026.12.13 JIN</h2>
+<p><strong><em>注： 在编写时刚刚成立，只能简述一下。</em></strong></p>`
     }
   };
 
   var allIds = [
-    "intro", "before-joining", "first-arrival", "shop-plugin", "build-town", "about-nations", "first-money", "resource-world-nether", "senluo-kitchen", "senluo-tavern", "money-making-guide", "lottery", "immersive-vehicles", "town-resources", "cheating-response", "behavior-chat", "world-map", "matopiraphai", "233-2233", "jinfanbo", "rhodes-island", "freedom-union", "dprk", "northeast-economic-alliance", "harbin-chronicle", "ok", "qwertyuiop", "gallery-1", "gallery-2", "fish-text3", "alex", "666", "fish-text2", "1", "zzx", "up", "fish-text4", "xyz", "pfmianbaoji", "net-music"
+    "intro", "before-joining", "first-arrival", "shop-plugin", "build-town", "about-nations", "first-money", "resource-world-nether", "senluo-kitchen", "senluo-tavern", "money-making-guide", "lottery", "immersive-vehicles", "town-resources", "cheating-response", "behavior-chat", "world-map", "matopiraphai", "233-2233", "jinfanbo", "rhodes-island", "freedom-union", "dprk", "northeast-economic-alliance", "harbin-chronicle", "ok", "qwertyuiop", "gallery-1", "gallery-2", "fish-text3", "alex", "666", "fish-text2", "1", "zzx", "up", "fish-text4", "xyz", "pfmianbaoji", "net-music", "euos"
   ];
 
   return {

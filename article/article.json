@@ -9,8 +9,8 @@
     "domain": "114.55.99.2:8000"
   },
   "topicCount": 10,
-  "articleCount": 40,
-  "lastUpdated": "2026-12-08",
+  "articleCount": 41,
+  "lastUpdated": "2026-12-13",
   "topics": [
     {
       "id": "intro",
@@ -80,7 +80,7 @@
       "parentId": "history",
       "order": 2,
       "emoji": "🏙️",
-      "articleCount": 7
+      "articleCount": 8
     },
     {
       "id": "godman",
@@ -644,6 +644,19 @@
       "tags": [],
       "file": "advanced/net-music.md",
       "source": "/wiki/#/doc/net-music"
+    },
+    {
+      "slug": "euos",
+      "order": 42,
+      "topic": "nations",
+      "title": "欧亚国家联盟‌Eurasian Union of States‌",
+      "description": "无",
+      "emoji": "📄",
+      "updated": "2026-12-13",
+      "readingTime": 5,
+      "tags": [],
+      "file": "history/nations/euos.md",
+      "source": "/wiki/#/doc/euos"
     }
   ]
 }
