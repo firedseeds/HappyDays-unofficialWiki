@@ -715,11 +715,12 @@ window.HAPPYDAYS_WIKI = (function () {
       updated: "2026-10-25",
       reading: 5,
       tags: [],
-      signatures: [{"author": "zzx", "at": "2026-12-07T22:05:55+08:00", "action": "update", "title": "自由联邦共同体 Freedom Union", "topic": "国家/城镇"}],
+      signatures: [{"author": "zzx", "at": "2026-12-07T22:05:55+08:00", "action": "update", "title": "自由联邦共同体 Freedom Union", "topic": "国家/城镇"}, {"author": "JINFANBO", "at": "2026-12-13T12:48:19+08:00", "action": "update", "title": "自由联邦共同体 Freedom Union", "topic": "国家/城镇"}],
       content: `<p>此国家由 瑞士联邦 和 CALIFORNIA 合并而成，目前是由日内瓦的Matopiraphai担任国家元首，各个成员城市组成联邦委员会，为目前HAPPYDAYS第二大国，共有27名成员（人员名称太多了，我懒得写awa）</p>
 <p>国家发展：以日内瓦为中心发展</p>
 <p>国家成就：1.开创了登山旅行行业，开辟了欧洲荒地，使瑞士成为欧洲与亚洲往来唯一枢纽</p>
-<ol class="steps"><li>是亚欧大铁路欧洲段终点，并以此为跳板前往北欧西欧等地区</li><li>开创了服务器房地产行业</li><li>拥有欧洲唯一一个国际机场</li><li>开创了服务器最早的快递物流行业</li><li>拥有全服务器最庞大的经济组织以及中央银行（自联中央银行）</li></ol>`
+<ol class="steps"><li>是亚欧大铁路欧洲段终点，并以此为跳板前往北欧西欧等地区</li><li>开创了服务器房地产行业</li><li>拥有欧洲唯一一个国际机场</li><li>开创了服务器最早的快递物流行业</li><li>拥有全服务器最庞大的经济组织以及中央银行（自联中央银行）</li></ol>
+<h2>现已与泛东北经济联盟合并了——2026.12.13 JIN</h2>`
     },
     "dprk": {
       title: "朝鲜民主主义人民共和国DPRK",
