@@ -750,7 +750,7 @@ window.HAPPYDAYS_WIKI = (function () {
       updated: "2026-10-25",
       reading: 1,
       tags: [],
-      signatures: [{"author": "233", "at": "2026-10-25T20:39:34+08:00", "action": "update", "title": "泛东北经济同盟", "topic": "国家/城镇"}, {"author": "233", "at": "2026-10-25T20:43:35+08:00", "action": "update", "title": "泛东北经济同盟", "topic": "国家/城镇"}, {"author": "233", "at": "2026-10-28T21:10:45+08:00", "action": "update", "title": "泛东北经济同盟", "topic": "nations"}, {"author": "233", "at": "2026-10-28T21:10:46+08:00", "action": "update", "title": "泛东北经济同盟", "topic": "nations"}, {"author": "233", "at": "2026-10-28T21:10:48+08:00", "action": "update", "title": "泛东北经济同盟", "topic": "nations"}, {"author": "233", "at": "2026-10-28T21:10:56+08:00", "action": "update", "title": "泛东北经济同盟", "topic": "nations"}, {"author": "233", "at": "2026-10-28T21:11:24+08:00", "action": "update", "title": "泛东北经济同盟", "topic": "nations"}, {"author": "233", "at": "2026-10-28T21:11:37+08:00", "action": "update", "title": "泛东北经济同盟", "topic": "nations"}],
+      signatures: [{"author": "233", "at": "2026-10-25T20:39:34+08:00", "action": "update", "title": "泛东北经济同盟", "topic": "国家/城镇"}, {"author": "233", "at": "2026-10-25T20:43:35+08:00", "action": "update", "title": "泛东北经济同盟", "topic": "国家/城镇"}, {"author": "233", "at": "2026-10-28T21:10:45+08:00", "action": "update", "title": "泛东北经济同盟", "topic": "nations"}, {"author": "233", "at": "2026-10-28T21:10:46+08:00", "action": "update", "title": "泛东北经济同盟", "topic": "nations"}, {"author": "233", "at": "2026-10-28T21:10:48+08:00", "action": "update", "title": "泛东北经济同盟", "topic": "nations"}, {"author": "233", "at": "2026-10-28T21:10:56+08:00", "action": "update", "title": "泛东北经济同盟", "topic": "nations"}, {"author": "233", "at": "2026-10-28T21:11:24+08:00", "action": "update", "title": "泛东北经济同盟", "topic": "nations"}, {"author": "233", "at": "2026-10-28T21:11:37+08:00", "action": "update", "title": "泛东北经济同盟", "topic": "nations"}, {"author": "JINFANBO", "at": "2026-12-13T12:47:19+08:00", "action": "update", "title": "泛东北经济同盟", "topic": "国家/城镇"}],
       content: `<h2>zzx成立的国家 以哈尔滨为首府</h2>
 <p>据zzx所述：“其实泛东北可以表示地图上的所有国家。</p>
 <p>比如朝鲜在威海东北，</p>
@@ -763,7 +763,8 @@ window.HAPPYDAYS_WIKI = (function () {
 <p><strong>震撼首发——233</strong></p>
 <p>注：标点符号为编者所加</p>
 <h2>你知道吗？这其实是zzx的第2次蟠桃</h2>
-<p><strong>由自由联邦共同体（FU）独立而来，详见zzx人物志</strong></p>`
+<p><strong>自由联邦共同体（FU）独立而来，详见zzx人物志</strong></p>
+<h2>神秘的是，泛东北经济联盟又和自由联邦共同体（FU）合并了——JIN</h2>`
     },
     "harbin-chronicle": {
       title: "哈尔滨地方志",
