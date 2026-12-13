@@ -1053,8 +1053,9 @@ window.HAPPYDAYS_WIKI = (function () {
       updated: "2026-12-13",
       reading: 5,
       tags: [],
-      signatures: [{"author": "JINFANBO", "at": "2026-12-13T13:53:21+08:00", "action": "create", "title": "欧亚国家联盟‌Eurasian Union of States‌", "topic": "国家/城镇"}],
-      content: `<h2>两个国家合并的一个国家——2026.12.13 JIN</h2>
+      signatures: [{"author": "JINFANBO", "at": "2026-12-13T13:53:21+08:00", "action": "create", "title": "欧亚国家联盟‌Eurasian Union of States‌", "topic": "国家/城镇"}, {"author": "JINFANBO", "at": "2026-12-13T13:59:08+08:00", "action": "update", "title": "欧亚国家联盟‌Eurasian Union of States‌", "topic": "国家/城镇"}],
+      content: `<h2>两个国家<strong>\`</strong>合并的一个国家——2026.12.13 JIN</h2>
+<p><strong>\`</strong> :（为 <em>FU</em> 和 <em>泛东北</em> ）</p>
 <p><strong><em>注： 在编写时刚刚成立，只能简述一下。</em></strong></p>`
     }
   };
