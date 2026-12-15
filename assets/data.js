@@ -13,7 +13,7 @@ window.HAPPYDAYS_WIKI = (function () {
       description: "HappyDays 服务器与知识库概览。",
       parentId: null,
       order: 1,
-      docs: ["intro"]
+      docs: ["intro", "zzq-probe-358"]
     },
     {
       id: "beginner",
@@ -1057,11 +1057,23 @@ window.HAPPYDAYS_WIKI = (function () {
       content: `<h2>两个国家<strong>\`</strong>合并的一个国家——2026.12.13 JIN</h2>
 <p><strong>\`</strong> :（为 <em>FU</em> 和 <em>泛东北</em> ）</p>
 <p><strong><em>注： 在编写时刚刚成立，只能简述一下。</em></strong></p>`
+    },
+    "zzq-probe-358": {
+      title: "zzq-probe-358",
+      emoji: "x",
+      category: "intro",
+      excerpt: "probe desc",
+      icon: "/icon.png",
+      updated: "2026-12-15",
+      reading: 1,
+      tags: ["probe"],
+      signatures: [{"author": "probe358", "at": "2026-12-15T21:48:29+08:00", "action": "create", "title": "zzq-probe-358", "topic": "简介"}],
+      content: `<p>probe358 body</p>`
     }
   };
 
   var allIds = [
-    "intro", "before-joining", "first-arrival", "shop-plugin", "build-town", "about-nations", "first-money", "resource-world-nether", "senluo-kitchen", "senluo-tavern", "money-making-guide", "lottery", "immersive-vehicles", "town-resources", "cheating-response", "behavior-chat", "world-map", "matopiraphai", "233-2233", "jinfanbo", "rhodes-island", "freedom-union", "dprk", "northeast-economic-alliance", "harbin-chronicle", "ok", "qwertyuiop", "gallery-1", "gallery-2", "fish-text3", "alex", "666", "fish-text2", "1", "zzx", "up", "fish-text4", "xyz", "pfmianbaoji", "net-music", "euos"
+    "intro", "before-joining", "first-arrival", "shop-plugin", "build-town", "about-nations", "first-money", "resource-world-nether", "senluo-kitchen", "senluo-tavern", "money-making-guide", "lottery", "immersive-vehicles", "town-resources", "cheating-response", "behavior-chat", "world-map", "matopiraphai", "233-2233", "jinfanbo", "rhodes-island", "freedom-union", "dprk", "northeast-economic-alliance", "harbin-chronicle", "ok", "qwertyuiop", "gallery-1", "gallery-2", "fish-text3", "alex", "666", "fish-text2", "1", "zzx", "up", "fish-text4", "xyz", "pfmianbaoji", "net-music", "euos", "zzq-probe-358"
   ];
 
   return {

@@ -9,8 +9,8 @@
     "domain": "114.55.99.2:8000"
   },
   "topicCount": 10,
-  "articleCount": 41,
-  "lastUpdated": "2026-12-13",
+  "articleCount": 42,
+  "lastUpdated": "2026-12-15",
   "topics": [
     {
       "id": "intro",
@@ -19,7 +19,7 @@
       "order": 1,
       "description": "HappyDays 服务器与知识库概览。",
       "emoji": "🚇",
-      "articleCount": 1,
+      "articleCount": 2,
       "parentId": null
     },
     {
@@ -657,6 +657,21 @@
       "tags": [],
       "file": "history/nations/euos.md",
       "source": "/wiki/#/doc/euos"
+    },
+    {
+      "slug": "zzq-probe-358",
+      "order": 43,
+      "topic": "intro",
+      "title": "zzq-probe-358",
+      "description": "probe desc",
+      "emoji": "x",
+      "updated": "2026-12-15",
+      "readingTime": 1,
+      "tags": [
+        "probe"
+      ],
+      "file": "intro/zzq-probe-358.md",
+      "source": "/wiki/#/doc/zzq-probe-358"
     }
   ]
 }
