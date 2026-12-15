@@ -9,7 +9,7 @@
     "domain": "114.55.99.2:8000"
   },
   "topicCount": 10,
-  "articleCount": 43,
+  "articleCount": 42,
   "lastUpdated": "2026-12-15",
   "topics": [
     {
@@ -19,7 +19,7 @@
       "order": 1,
       "description": "HappyDays 服务器与知识库概览。",
       "emoji": "🚇",
-      "articleCount": 3,
+      "articleCount": 2,
       "parentId": null
     },
     {
@@ -672,21 +672,6 @@
       ],
       "file": "intro/zzq-probe-358.md",
       "source": "/wiki/#/doc/zzq-probe-358"
-    },
-    {
-      "slug": "vf96-probe-check",
-      "order": 44,
-      "topic": "intro",
-      "title": "vf96-probe-check",
-      "description": "verification probe",
-      "emoji": "x",
-      "updated": "2026-12-15",
-      "readingTime": 1,
-      "tags": [
-        "probe"
-      ],
-      "file": "intro/vf96-probe-check.md",
-      "source": "/wiki/#/doc/vf96-probe-check"
     }
   ]
 }

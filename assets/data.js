@@ -13,7 +13,7 @@ window.HAPPYDAYS_WIKI = (function () {
       description: "HappyDays 服务器与知识库概览。",
       parentId: null,
       order: 1,
-      docs: ["intro", "zzq-probe-358", "vf96-probe-check"]
+      docs: ["intro", "zzq-probe-358"]
     },
     {
       id: "beginner",
@@ -1069,23 +1069,11 @@ window.HAPPYDAYS_WIKI = (function () {
       tags: ["probe"],
       signatures: [{"author": "probe358", "at": "2026-12-15T21:48:29+08:00", "action": "create", "title": "zzq-probe-358", "topic": "简介"}],
       content: `<p>probe358 body</p>`
-    },
-    "vf96-probe-check": {
-      title: "vf96-probe-check",
-      emoji: "x",
-      category: "intro",
-      excerpt: "verification probe",
-      icon: "/icon.png",
-      updated: "2026-12-15",
-      reading: 1,
-      tags: ["probe"],
-      signatures: [{"author": "vf96", "at": "2026-12-15T21:59:46+08:00", "action": "create", "title": "vf96-probe-check", "topic": "简介"}],
-      content: `<p>vf96 verification body</p>`
     }
   };
 
   var allIds = [
-    "intro", "before-joining", "first-arrival", "shop-plugin", "build-town", "about-nations", "first-money", "resource-world-nether", "senluo-kitchen", "senluo-tavern", "money-making-guide", "lottery", "immersive-vehicles", "town-resources", "cheating-response", "behavior-chat", "world-map", "matopiraphai", "233-2233", "jinfanbo", "rhodes-island", "freedom-union", "dprk", "northeast-economic-alliance", "harbin-chronicle", "ok", "qwertyuiop", "gallery-1", "gallery-2", "fish-text3", "alex", "666", "fish-text2", "1", "zzx", "up", "fish-text4", "xyz", "pfmianbaoji", "net-music", "euos", "zzq-probe-358", "vf96-probe-check"
+    "intro", "before-joining", "first-arrival", "shop-plugin", "build-town", "about-nations", "first-money", "resource-world-nether", "senluo-kitchen", "senluo-tavern", "money-making-guide", "lottery", "immersive-vehicles", "town-resources", "cheating-response", "behavior-chat", "world-map", "matopiraphai", "233-2233", "jinfanbo", "rhodes-island", "freedom-union", "dprk", "northeast-economic-alliance", "harbin-chronicle", "ok", "qwertyuiop", "gallery-1", "gallery-2", "fish-text3", "alex", "666", "fish-text2", "1", "zzx", "up", "fish-text4", "xyz", "pfmianbaoji", "net-music", "euos", "zzq-probe-358"
   ];
 
   return {
