@@ -1063,7 +1063,7 @@ window.HAPPYDAYS_WIKI = (function () {
       emoji: "x",
       category: "intro",
       excerpt: "probe desc",
-      icon: "/icon.png",
+      icon: "/article/icon/zzq-probe-358.png",
       updated: "2026-12-15",
       reading: 1,
       tags: ["probe"],
