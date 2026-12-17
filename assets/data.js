@@ -1079,9 +1079,12 @@ window.HAPPYDAYS_WIKI = (function () {
       updated: "2026-12-17",
       reading: 5,
       tags: [],
-      signatures: [{"author": "CR450AF", "at": "2026-12-17T23:03:14+08:00", "action": "create", "title": "450简介", "topic": "人物志"}],
-      content: `<h2>小节标题</h2>
-<p>在这里写正文。</p>`
+      signatures: [{"author": "CR450AF", "at": "2026-12-17T23:03:14+08:00", "action": "create", "title": "450简介", "topic": "人物志"}, {"author": "CR450AF", "at": "2026-12-17T23:10:28+08:00", "action": "update", "title": "450简介", "topic": "人物志"}],
+      content: `<p>当铁路爱好者当上了建筑局局长，会发生什么？ 450为您揭晓 ****年<strong>月</strong>日，450成功当上了泛东北地区的建筑局长</p>
+<p>“对此，我感到十分兴奋与荣幸”450说</p>
+<p>在CR450AF的工作下，一座座建筑便拔地而起（虽然全是自己一人当黑奴建的），我们的450对此表示</p>
+<p>“十分有成就感”</p>
+<p>今后，450将更加努力，争取建设更多建筑，挣得更多的money（awa）</p>`
     }
   };
 
