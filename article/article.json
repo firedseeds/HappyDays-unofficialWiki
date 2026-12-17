@@ -9,8 +9,8 @@
     "domain": "114.55.99.2:8000"
   },
   "topicCount": 10,
-  "articleCount": 42,
-  "lastUpdated": "2026-12-15",
+  "articleCount": 43,
+  "lastUpdated": "2026-12-17",
   "topics": [
     {
       "id": "intro",
@@ -70,7 +70,7 @@
       "parentId": "history",
       "order": 1,
       "emoji": "👤",
-      "articleCount": 6
+      "articleCount": 7
     },
     {
       "id": "nations",
@@ -672,6 +672,19 @@
       ],
       "file": "intro/zzq-probe-358.md",
       "source": "/wiki/#/doc/zzq-probe-358"
+    },
+    {
+      "slug": "450",
+      "order": 44,
+      "topic": "people",
+      "title": "450简介",
+      "description": "论建筑局长是如何挣钱的",
+      "emoji": "📄",
+      "updated": "2026-12-17",
+      "readingTime": 5,
+      "tags": [],
+      "file": "history/people/450.md",
+      "source": "/wiki/#/doc/450"
     }
   ]
 }
