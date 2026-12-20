@@ -611,12 +611,13 @@ window.HAPPYDAYS_WIKI = (function () {
       updated: "2026-10-25",
       reading: 1,
       tags: [],
-      signatures: [{"author": "zzx", "at": "2026-11-01T23:26:26+08:00", "action": "update", "title": "Matopiraphai本纪", "topic": "人物志"}],
+      signatures: [{"author": "zzx", "at": "2026-11-01T23:26:26+08:00", "action": "update", "title": "Matopiraphai本纪", "topic": "人物志"}, {"author": "zzx", "at": "2026-12-20T20:41:03+08:00", "action": "update", "title": "Matopiraphai本纪", "topic": "人物志"}],
       content: `<h2>人物简介：</h2>
 <p><strong>入服时间：</strong></p>
 <p><strong>2026年8月8日</strong></p>
 <p><strong>担任职务：</strong></p>
-<p><strong>瑞士联邦委员会（现今自由联邦共同体欧洲大区总代理）主席</strong></p>
+<p><strong>瑞士联邦委员会主席 &amp; 自由联邦共同体主席</strong></p>
+<p><strong>12月13日更新：瑞士联邦委员会主席 &amp; 亚欧国家联盟元首</strong></p>
 <p><strong>人物评价：</strong></p>
 <p><strong>欧洲第一财阀，创建了欧洲最大城市，广募建筑师，使欧洲曾经之荒芜之地，发展至今的勃勃生机万物竟发，也曾助力了东北的发展。——zzx</strong></p>
 <h2>人物履历</h2>
