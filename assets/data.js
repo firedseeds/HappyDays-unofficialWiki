@@ -841,7 +841,7 @@ window.HAPPYDAYS_WIKI = (function () {
       updated: "2026-10-25",
       reading: 1,
       tags: [],
-      signatures: [],
+      signatures: [{"author": "zzx", "at": "2026-12-20T21:01:40+08:00", "action": "update", "title": "请输入文本（2）", "topic": "妙妙图片集"}],
       content: `<p><img src="assets/image/gallery-2/1791127683915-48391af4-0c07-4bb6-b1a3-b051fbaef2d9.png" alt="图片" loading="lazy" decoding="async"></p>`
     },
     "fish-text3": {
