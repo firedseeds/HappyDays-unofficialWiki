@@ -920,9 +920,9 @@ window.HAPPYDAYS_WIKI = (function () {
       updated: "2026-10-25",
       reading: 1,
       tags: [],
-      signatures: [{"author": "zzx", "at": "2026-11-01T23:25:53+08:00", "action": "update", "title": "zzx", "topic": "人物志"}, {"author": "zzx", "at": "2026-11-01T23:26:09+08:00", "action": "update", "title": "zzx列传", "topic": "人物志"}, {"author": "zzx", "at": "2026-11-02T23:57:17+08:00", "action": "update", "title": "zzx列传", "topic": "people"}, {"author": "zzx", "at": "2026-11-02T23:57:18+08:00", "action": "update", "title": "zzx列传", "topic": "people"}, {"author": "zzx", "at": "2026-11-02T23:57:21+08:00", "action": "update", "title": "zzx列传", "topic": "人物志"}, {"author": "zzx", "at": "2026-11-02T23:57:26+08:00", "action": "update", "title": "zzx列传", "topic": "人物志"}],
+      signatures: [{"author": "zzx", "at": "2026-11-01T23:25:53+08:00", "action": "update", "title": "zzx", "topic": "人物志"}, {"author": "zzx", "at": "2026-11-01T23:26:09+08:00", "action": "update", "title": "zzx列传", "topic": "人物志"}, {"author": "zzx", "at": "2026-11-02T23:57:17+08:00", "action": "update", "title": "zzx列传", "topic": "people"}, {"author": "zzx", "at": "2026-11-02T23:57:18+08:00", "action": "update", "title": "zzx列传", "topic": "people"}, {"author": "zzx", "at": "2026-11-02T23:57:21+08:00", "action": "update", "title": "zzx列传", "topic": "人物志"}, {"author": "zzx", "at": "2026-11-02T23:57:26+08:00", "action": "update", "title": "zzx列传", "topic": "人物志"}, {"author": "zzx", "at": "2026-12-20T20:54:03+08:00", "action": "update", "title": "zzx列传", "topic": "人物志"}],
       content: `<h2>主要事迹：</h2>
-<ol class="steps"><li>把Alex带进服务器 （详见神人堂）</li><li>连续发展了哈尔滨长达2.5月(截至26/9/27)</li><li>在日内瓦承建了朝鲜，日本大使馆</li></ol>
+<ol class="steps"><li>把Alex带进服务器 （详见神人堂）</li><li>连续发展了哈尔滨长达2.5月(截至26/9/27)</li><li>在日内瓦承建了朝鲜，日本大使馆</li><li>于10月18日从自由联邦蟠桃，建立了泛东北经济联盟</li><li>于12月13日为了世界和平，同意了在泛东北经济联盟发展最巅峰时与环球联邦公司（原自由联邦共同体）合并，其美谈。现担任亚欧国家联盟名誉元首（吟游诗人）</li></ol>
 <h2>人物简介</h2>
 <p><strong>入服时间</strong></p>
 <p><strong>2026年7月12日</strong></p>
